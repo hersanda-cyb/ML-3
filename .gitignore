@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.DS_Store
+data/
+outputs/
+
+# Rekaman suara pribadi: jangan pernah di-push
+references/
+*.wav
+*.mp3
+*.m4a

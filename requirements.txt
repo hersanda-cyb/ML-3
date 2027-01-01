@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+numpy
+matplotlib
+scikit-learn
+soundfile
+openai-whisper
+transformers
+gTTS
+
+# Hanya untuk lab35_qwen_tts_full.py
+qwen-tts
